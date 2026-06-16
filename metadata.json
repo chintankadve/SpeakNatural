@@ -1,0 +1,6 @@
+{
+  "name": "SpeakNatural",
+  "description": "Learn high-frequency English sentence chunks with smart spacing active recall and real-time Gemini AI spoken evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
